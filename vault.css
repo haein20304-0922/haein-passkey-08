@@ -1,0 +1,23 @@
+#summary-title,dialog header,.line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#open,dialog button{display:inline-flex;width:auto;justify-content:center;gap:6px;font:inherit;font-size:14px;border-radius:7px;padding:9px 12px;color:#225979;cursor:pointer}
+#open{background:#edf4fa;border:1px solid #d6e3f0;font-size:13px}
+dialog{color:var(--navy);border:0;border-radius:16px;width:min(450px,94vw);padding:clamp(18px,4vw,30px);box-shadow:0 24px 80px #0b20394d}
+dialog::backdrop{background:#0b203980}
+dialog h2{font-size:22px;border:0;padding:0;margin:0}
+dialog header{padding-bottom:12px;border-bottom:1px solid var(--rule)}
+#close{font-size:24px;padding:0 6px}
+dialog p,dialog small{font-size:14px;font-weight:500;color:var(--ink-muted);margin:16px 0}
+dialog small{font-size:12px;display:block}
+dialog label{display:block;margin:18px 0 7px;font-size:14px}
+dialog input,dialog textarea{width:100%;padding:12px;border:1px solid #becddc;border-radius:7px;font:normal 16px/1.6 inherit;font-family:inherit;font-size:16px;color:inherit;line-height:1.6;resize:vertical}
+dialog button.primary{background:var(--navy);color:white;padding:11px 18px}
+#entry button{width:100%;margin-top:12px}
+#private{margin-top:14px}
+.keys{padding-top:14px;border-top:1px solid var(--rule)}
+#list .line{font-size:13px;background:#f1f5f9;border-radius:6px;padding:4px 10px;margin:6px 0}
+#list button{color:#a63f40}
+dialog button:disabled{opacity:.5;cursor:default}
+#status{margin:8px 0 0;color:#90401e}
+#status:empty{display:none}
+#cards p{margin:6px 0;padding:8px 10px;background:#eff5fa;font-size:13px;border-radius:6px}
+#cards strong{margin-right:12px;font-weight:700;color:var(--navy)}
